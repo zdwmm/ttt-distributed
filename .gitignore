@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.idea/
+.ttt_session*
+p1.txt
+p2.txt
+*.log

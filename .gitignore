@@ -4,4 +4,4 @@ __pycache__/
 .ttt_session*
 p1.txt
 p2.txt
-*.log
+*.logserver.log

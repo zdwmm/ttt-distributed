@@ -79,6 +79,8 @@ def display_state(message, mark):
         lines.append("等待第二位玩家连接。")
     else:
         lines.append(f"当前轮到 {message['turn']}")
+    if result is not None:
+        lines.append("5 秒后自动开始新一局")
     print("\n".join(lines), flush=True)
 
 
@@ -88,8 +90,6 @@ async def receive_updates(connection, mark):
         kind = message["type"]
         if kind == "state":
             display_state(message, mark)
-            if message["result"] is not None:
-                return True
         elif kind == "closed":
             print(message["reason"], flush=True)
             return True
